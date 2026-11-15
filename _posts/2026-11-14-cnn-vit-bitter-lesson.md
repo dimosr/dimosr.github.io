@@ -44,7 +44,7 @@ The key mechanism is **self-attention**. Each patch can use information from oth
 
 This is different from a standard CNN, where information initially flows through local neighbourhoods and larger receptive fields emerge as layers are stacked.
 
-![A typical Vision Transformer architecture](images/vit_architecture.jpg)
+![A typical Vision Transformer architecture](../assets/img/posts/vit_architecture.jpg)
 
 The trade-off is that ViTs have fewer built-in assumptions about images. They can learn relationships between distant regions directly, but they also need to learn more of the underlying visual structure from data. In the original ViT setup, self-attention also has a computational cost that grows quadratically with the number of patches.
 
