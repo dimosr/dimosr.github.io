@@ -55,7 +55,7 @@ The simplified balance-sheet changes look like this:
 
 The investor has swapped one financial asset for another. The banking system has more central-bank reserves, and the central bank has a larger balance sheet.
 
-![Simplified QE and QT balance-sheet flows](qe-qt-balance-sheet-flow.png)
+![Simplified QE and QT balance-sheet flows](../assets/img/posts/qe-qt-balance-sheet-flow.png)
 
 A useful way to think about QE is that it changes the composition of assets held by the private sector. Investors have fewer long-term government bonds and more deposits or other liquid assets. This can encourage them to rebalance into other assets, and it can push down longer-term yields.
 
@@ -90,7 +90,7 @@ QE works in the opposite direction. By buying bonds, the central bank can put do
 
 QT removes some of that support. All else equal, a larger amount of government bonds must be held by private investors. Bond prices may fall and yields may rise, tightening financial conditions.
 
-![How monetary tightening reaches the real economy](monetary-tightening-transmission.png)
+![How monetary tightening reaches the real economy](../assets/img/posts/monetary-tightening-transmission.png)
 
 But there is an important qualification: QT does not mechanically raise yields by a fixed amount. Bond yields also reflect expectations for future Bank Rate, inflation expectations, government borrowing, global demand for safe assets and investors' appetite for risk. In practice, the effect of QT is difficult to isolate from these other forces.
 
